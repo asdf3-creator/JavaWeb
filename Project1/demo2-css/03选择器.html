@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选择器</title>
+    <!-- solid 表示实线 border-radius 属性，用于设置元素的边框圆角-->
+    <style>
+        /* 1 元素选择器（书上说叫标记选择器） 根据标签的名字确定样式的作用元素 
+           语法：标签名{}
+           缺点: 某些同名的元素不希望使用某些样式
+           某些不同名的元素也使用该样式,都无法协调
+           2 id选择器 根据标签的id值确定样式的作用元素
+           一般每个元素都有id属性,但是在一个页面中,id的值不应该相同,id具有唯一性
+           语法：#id值{}
+           缺点: id值有唯一性,样式只能作用到一个元素上
+           3 class选择器 根据元素的class属性值确定样式的作用元素
+           元素的的class属性值可以重复 而且一个元素的class属性可以有多个值语法:
+           .class属性值{}
+        */
+        /* input{
+            width: 30px;
+            height: 30px;
+            background-color: aqua;
+            color: #000;
+            border: 3px green solid;
+            font-size: 22px;
+            font-family: 宋体;
+            border-radius: 5px;
+            line-height: 150%;
+            
+        } */
+        /* #btn1{
+            width: 30px;
+            height: 30px;
+            background-color: aqua;
+            color: #000;
+            border: 3px green solid;
+            font-size: 22px;
+            font-family: 宋体;
+            border-radius: 5px;
+            line-height: 150%;
+            
+        } */
+        .shapeCalss{
+            width: 30px;
+            height: 30px;
+            border-radius: 5px;
+        }
+        .colorClass{
+            background-color: bisque;
+            color: aquamarine;
+            border: 3px solid black;
+        }
+        .fontClass{
+            font-size: 10px;
+            font-family:"隶书";
+            line-height: 30px;
+        }
+    </style>
+</head>
+<body>
+    <p>
+        <h2>标记选择器</h2>
+        <!-- 在标记选择其中的 -->
+    <input type="button" value="a"/>
+    <input type="button" value="b"/>
+    <input type="button" value="c"/>
+    <!-- 未在标记选择其中的 -->
+    <button>d</button>
+    </p>
+
+    <p>
+        <h2>id选择器</h2>
+    <input id="btn1" type="button" value="a"/>
+    <input id="btn2"type="button" value="b"/>
+    <input id="btn3" type="button" value="c"/>
+    <button id="btn4">d</button>
+    </p>
+
+    <p>
+        <h2>类别选择器</h2>
+    <input id="btn1" class="shapeCalss colorClass fontClass" type="button" value="a"/>
+    <input id="btn2" class="colorClass" type="button" value="b"/>
+    <input id="btn3" class="fontClass"type="button" value="c"/>
+    <button id="btn4">d</button>
+    </p>
+</body>
+</html>

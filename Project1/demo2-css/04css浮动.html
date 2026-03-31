@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- CSS 的 Float(浮动)使元素脱离文档流，按照指定的方向(左或右发生移动)，
+         直到它的外边缘碰到包含框或另一个浮动框的边框为止 
+        * 浮动设计的初衷为了解决文字环绕图片问题，浮动后一定不会将文字挡住，这是设计初衷。
+        *文档流是是文档中可显示对象在排列时所占用的位置/空间，而脱离文档流就是在页面中不占位置了。
+     -->
+    <style>
+        /* display: inline; block块元素(默认) inline 行内*/
+        .outDiv{
+            width:500px;
+            height:300px;
+            border: 5px solid green;
+            background-color: bisque;
+        }
+        .innerDiv{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+        
+        }
+        .d1{background-color: rgb(214, 148, 148);float: left;}
+        .d2{background-color: rgb(176, 207, 176);float: left;}
+        .d3{background-color: rgb(186, 186, 236);float: left;}
+    </style>
+</head>
+<body>
+    <div class="outDiv">
+        <div class="innerDiv d1">div1</div>
+        <div class="innerDiv d2">div2</div>
+        <div class="innerDiv d3">div3</div>
+    </div>
+</body>
+</html>

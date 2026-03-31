@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <!-- <script>
+     
+        for(var i=1;i<=9;i++){       
+            for(var j=1;j<=i;j++){
+                document.write(i+"*"+j+"="+(i*j)+"&nbsp;&nbsp;&nbsp;&nbsp;")              
+            }
+            document.write("<hr>")
+        }
+    </script> -->
+    <script>
+        var arr=["北京","上海","重庆"]
+        /* document.write("<ul>")
+            for(var index=0;index<arr.length;index++){
+                document.write("<li>"+arr[index]+"</li>")
+            }
+        document.write("</ul>")
+ */ 
+            document.write("<ul>")
+            for(var index in arr){//加载出来的index为索引
+                document.write("<li>"+arr[index]+"</li>")
+            }
+        document.write("</ul>")
+  
+    </script>
+</head>
+<body>
+
+</body>
+</html>

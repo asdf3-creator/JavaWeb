@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- margin 外边距
+         border 边框
+         padding 内边框 
+         这个padding会把原有的盒子模型撑大，以保持原有区域（内边框以内的区域）不变 
+         -->
+    <style>
+        /* display: inline; block块元素(默认) inline 行内*/
+        .outDiv{
+            width:500px;
+            height:300px;
+            border: 5px solid green;
+            background-color: bisque;
+            margin: 0px auto;
+        }
+        .innerDiv{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            float: left;
+        }
+        .d1{background-color: rgb(214, 148, 148);
+        /* margin-right: 10px;
+        margin-top: 10px;
+        margin-left: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 10px; */
+        
+        /* margin: 10px; *//* 只有一个值时，包含上下左右 */
+        /* margin: 10px 20px; *//* 只有两个值时，前者为上下两个值，后者为左右两个值 */
+        /* margin:10px 20px 30px 40px; *//* 有四个值时，上右下左 顺时针方向 */
+        /* border中设置属性的值也是这种规律 */
+        }
+        .d2{background-color: rgb(176, 207, 176);}
+        .d3{background-color: rgb(186, 186, 236);}
+    </style>
+</head>
+<body>
+    <div class="outDiv">
+        <div class="innerDiv d1">div1</div>
+        <div class="innerDiv d2">div2</div>
+        <div class="innerDiv d3">div3</div>
+    </div>
+</body>
+</html>

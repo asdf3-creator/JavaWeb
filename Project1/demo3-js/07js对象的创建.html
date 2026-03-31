@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+       
+   /*  JAVA中  类 >>> 实例化 >>>对象
+    js中
+    创建对象的语法
+    方式1 new Object()
+    方式2 {属性名:属性值, ...... ，函数名:function(){}} */
+    
+    /* var age=11
+    var person =new Object()
+    //对象的属性?添加属性
+    person.name="tar"
+    person.age=10
+    //对象的方法?添加方法
+    person.eat=function(food){
+        console.log(this.age+"岁的tar在吃"+food)
+    }
+    //访问属性
+    console.log(person.name)
+    console.log(person.age)
+    //访问方法
+    person.eat("火锅") */
+    var person={
+        name:"张三",
+        age:"10",
+        eat:function(food){
+        console.log(this.age+"岁的tar在吃"+food)
+        }
+    }
+    //访问属性
+    console.log(person.name)
+    console.log(person.age)
+    //访问方法
+    person.eat("火锅")
+    </script>
+    
+</head>
+<body>
+    
+</body>
+</html>

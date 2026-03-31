@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        /* if结构 */
+
+        /* 根据月份输出季节 */
+        /* prompt返回的结果就是用户在窗口上输入的值，以string类型返回的 */
+        /* var monthStr=prompt("请输出月份")
+        console.log(typeof monthStr)
+        var month=Number.parseInt(monthStr)
+        console.log(typeof month)
+        if(month==12||1==month==2){
+            console.log("spring")
+        }else if(3<=month&&month<=5){
+            console.log("summer")
+        }else if(6<=month&&month<=8){
+            console.log("autumn")
+        }else if(9<=month&&month<=11){
+            console.log("winter")
+        }else{
+            console.log("说点有用的")
+        } */
+       /* 
+       1 非空字符串 会判断为true
+       2 非空对象会判断为 true
+       3 非0 number 会判断为 true
+        */
+       if('false'){
+        console.log(true)
+       }else{
+        console.log(false)
+       }
+
+       if('sda'){
+        console.log(true)
+       }else{
+        console.log(false)
+       }
+
+       if(''){//空字符串
+        console.log(true)
+       }else{
+        console.log(false)
+       }
+
+       if(new Object()){//放的对象进来
+        console.log(true)
+       }else{
+        console.log(false)
+       }
+       /* switch结构 */
+       
+       var monthStr=prompt("请输出月份")
+       var month=Number.parseInt(monthStr)
+       switch(month){
+       case 3:
+       case 4:
+       case 5:
+           console.log("春季");
+           break;
+       case 6:
+       case 7:
+       case 8:
+           console.log("夏季");
+           break;
+       case 9:
+       case 10:
+       case 11:
+           console.log("秋季");
+           break;
+       case 1:
+       case 2:
+       case 12:
+           console.log("冬季");
+           break;
+       default :
+           console.log("月份有误");
+   }
+       
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

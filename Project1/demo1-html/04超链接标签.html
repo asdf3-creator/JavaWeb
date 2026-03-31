@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+    超链接标签
+    a
+        href 用于定义要跳转的目标资源的地址
+            1、完整的url https://www.xjnu.edu.cn/
+            2、相对路径
+                以当前资源的所在路径为出发点去找目标资源
+                    ./表示的当前资源的所在路径，可以省略不写的
+                    ../示当前资源的上一层路径，需要时必须显示写出
+            3、绝对路径
+                无论当前资源在哪里，使用固定的位置作为出发点去找目标资源
+                    以/开头
+        target 用于定义目标资源的打开方式
+            _self   在当前窗口打开目标资源
+            _blank  开启新窗口打开目标资源
+     -->
+    <a href="https://www.xjnu.edu.cn/" target="_self">新疆师范大学（当前页面）</a>
+    <br/>
+    <a href="https://www.xjnu.edu.cn/" target="_blank">新疆师范大学（新页面）</a>
+    <!--
+    br*4  ==>  <br><br><br><br>
+    -->
+    <br><br><br><br>
+    <!-- 相对路径 -->
+    <a href="02标题段落换行.html" target="_blank">02标题段落换行</a>
+    <!-- 
+    02标题段落换行.html 和 ./02标题段落换行.html没有区别，只是省略了
+    -->
+    <br>
+    <a href="a/test.html" target="_blank">02标题段落换行</a>
+    <br>
+    <a href="/demo1-html/a/b/test1.html" target="_blank">test1文件</a>
+</body>
+</html>
